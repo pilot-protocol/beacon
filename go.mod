@@ -1,9 +1,9 @@
 module github.com/pilot-protocol/beacon
 
-go 1.25.13
+go 1.26
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/pilot-protocol/common v0.6.2
 	golang.org/x/net v0.58.0
 )
